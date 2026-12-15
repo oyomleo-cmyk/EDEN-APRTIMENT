@@ -70,6 +70,14 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 .amenity-symbol { width: 38px; height: 38px; display: grid; place-items: center; margin-bottom: 18px; border: 1px solid #c8c8bb; border-radius: 50%; color: #8d7447; font-size: 16px; }
 .amenity-card h3 { margin-bottom: 7px; font-size: 21px; }
 .amenity-card p { margin-bottom: 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
+.amenity-image-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 40px; }
+.amenity-image-card { min-height: 320px; position: relative; overflow: hidden; background: var(--forest-soft); }
+.amenity-image-card::after { position: absolute; inset: 0; content: ""; background: linear-gradient(0deg, rgba(10,20,15,.8), transparent 70%); }
+.amenity-image-card img { position: absolute; inset: 0; width: 100%; height: 100%; transition: transform .5s ease; }
+.amenity-image-card:hover img { transform: scale(1.035); }
+.amenity-image-copy { position: absolute; z-index: 1; right: 24px; bottom: 22px; left: 24px; color: white; }
+.amenity-image-copy .eyebrow { margin-bottom: 9px; }
+.amenity-image-copy h3 { margin-bottom: 0; font-size: 29px; }
 .garden-feature, .parking-feature { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 7%; margin-top: 54px; background: var(--cream); }
 .garden-feature img, .parking-feature img { height: 380px; }
 .garden-copy, .parking-copy { padding: 35px; }
@@ -114,7 +122,7 @@ footer { padding: 24px 0; color: rgba(255,255,255,.7); background: var(--forest)
   .nav-cta { margin: 12px 0 8px; padding: 11px; text-align: center; }
   .page-hero { min-height: 300px; padding: 54px 0 42px; }
   .section { padding: 58px 0; }
-  .rate-grid, .block-strip, .amenity-grid, .garden-feature, .parking-feature, .location-grid { grid-template-columns: 1fr; }
+  .rate-grid, .block-strip, .amenity-grid, .amenity-image-grid, .garden-feature, .parking-feature, .location-grid { grid-template-columns: 1fr; }
   .rate-card img { height: 220px; }
   .rate-body { min-height: 220px; }
   .block-strip { gap: 13px; margin-top: 34px; }

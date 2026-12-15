@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" role="img" aria-labelledby="title description">
+  <title id="title">Standby backup generator</title>
+  <desc id="description">Illustration of a modern standby generator in a clean utility room.</desc>
+  <defs>
+    <linearGradient id="wall" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#526a5c"/>
+      <stop offset="1" stop-color="#17251e"/>
+    </linearGradient>
+    <linearGradient id="case" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#e9e5d8"/>
+      <stop offset="1" stop-color="#b8b8aa"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" x2="1">
+      <stop offset="0" stop-color="#79877f"/>
+      <stop offset=".5" stop-color="#d0d0c5"/>
+      <stop offset="1" stop-color="#737f77"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="650" fill="url(#wall)"/>
+  <path d="M0 470h1000v180H0z" fill="#263a30"/>
+  <path d="M0 480h1000" stroke="#91a193" stroke-opacity=".35" stroke-width="3"/>
+  <path d="M120 95h220v250H120z" fill="#aebbb0" fill-opacity=".08" stroke="#d7ddcf" stroke-opacity=".3" stroke-width="3"/>
+  <path d="M150 125h160v195H150z" fill="#9ab2a5" fill-opacity=".14"/>
+  <path d="M0 540h1000" stroke="#c6a86a" stroke-opacity=".2" stroke-width="4"/>
+  <ellipse cx="535" cy="516" rx="340" ry="38" fill="#07110c" fill-opacity=".38"/>
+  <path d="M260 230h535l55 75v212H220V298z" fill="url(#case)" stroke="#f6f4ee" stroke-opacity=".7" stroke-width="4"/>
+  <path d="M260 230h535v67H235z" fill="#f3f0e5"/>
+  <path d="M250 315h385v164H250z" fill="#263a30"/>
+  <path d="M275 337h338M275 359h338M275 381h338M275 403h338M275 425h338M275 447h338" stroke="#9eaa9f" stroke-width="9" stroke-linecap="round" opacity=".8"/>
+  <rect x="660" y="324" width="145" height="116" rx="7" fill="#d2d1c5" stroke="#919b90" stroke-width="4"/>
+  <rect x="680" y="342" width="105" height="49" rx="5" fill="#17251e"/>
+  <rect x="693" y="353" width="72" height="25" rx="3" fill="#87a591"/>
+  <circle cx="702" cy="413" r="8" fill="#c6a86a"/>
+  <circle cx="731" cy="413" r="8" fill="#63826f"/>
+  <circle cx="760" cy="413" r="8" fill="#63826f"/>
+  <path d="M317 230v-38h55v38M702 230v-55h68v55" fill="none" stroke="url(#metal)" stroke-width="15" stroke-linejoin="round"/>
+  <path d="M250 490v35M785 490v35" stroke="#a7afa5" stroke-width="19" stroke-linecap="round"/>
+  <path d="M228 526h58M755 526h58" stroke="#121b15" stroke-width="15" stroke-linecap="round"/>
+  <circle cx="838" cy="273" r="7" fill="#c6a86a"/>
+</svg>
