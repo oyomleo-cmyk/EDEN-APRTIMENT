@@ -13,7 +13,8 @@
 <body>
   <header class="site-header"><nav class="nav wrap" aria-label="Main navigation">
     <a class="brand" href="home.html"><span class="brand-mark" aria-hidden="true">E</span><span class="brand-name">Eden Apartment</span></a>
-    <div class="nav-links"><a href="home.html">Home</a><a href="residences.html">Residences &amp; rates</a><a href="amenities.html" aria-current="page">Amenities</a><a href="gallery.html">Gallery</a><a href="location.html">Location</a></div>
+    <button class="mobile-nav-toggle" type="button" aria-expanded="false" aria-controls="page-nav-links">Menu</button>
+    <div class="nav-links" id="page-nav-links"><a href="home.html">Home</a><a href="residences.html">Residences &amp; rates</a><a href="amenities.html" aria-current="page">Amenities</a><a href="gallery.html">Gallery</a><a href="location.html">Location</a></div>
   </nav></header>
   <main>
     <section class="page-hero" style="background-image:linear-gradient(90deg,rgba(13,27,19,.76),rgba(13,27,19,.2)),url('https://images.unsplash.com/photo-1572331165267-854da2b10ccc?auto=format&amp;fit=crop&amp;w=1800&amp;q=82')">
@@ -38,6 +39,7 @@
     </section>
     <section class="closing"><div class="wrap"><p class="eyebrow">Find your fit</p><h2>Make Eden your home.</h2><p>Explore the furnished residences and monthly rates.</p><a class="button button-dark" href="residences.html">View residences &amp; rates <span aria-hidden="true">→</span></a></div></section>
   </main>
-  <footer><div class="wrap footer-row"><a class="footer-brand" href="home.html">Eden Apartment</a><span>Naguru Ntinda II Road · Kampala, Uganda</span><span>© Eden Apartment</span></div></footer>
+  <footer><div class="wrap footer-row"><a class="footer-brand" href="home.html">Eden Apartment</a><nav class="footer-links" aria-label="Footer navigation"><a href="home.html">Home</a><a href="residences.html">Residences</a><a href="amenities.html">Amenities</a><a href="gallery.html">Gallery</a><a href="location.html">Location</a></nav><span>Naguru Ntinda II Road · Kampala, Uganda</span><span>© Eden Apartment</span></div></footer>
+  <script src="pages.js"></script>
 </body>
 </html>
