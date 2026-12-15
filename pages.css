@@ -84,8 +84,23 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 .garden-copy h2, .parking-copy h2 { margin-bottom: 13px; font-size: 35px; }
 .garden-copy p:last-child, .parking-copy p:last-child { margin-bottom: 0; color: var(--muted); font-size: 13px; line-height: 1.8; }
 
+.facility-heading { max-width: 680px; margin: 58px auto 28px; text-align: center; }
+.facility-heading .eyebrow { justify-content: center; }
+.facility-heading h2 { margin: 0; font-size: clamp(32px, 4vw, 46px); }
+.equipment-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 40px; }
+.equipment-card { overflow: hidden; background: var(--cream); }
+.equipment-card img { height: 255px; }
+.equipment-card > div { padding: 22px; }
+.equipment-card .eyebrow { margin-bottom: 10px; }
+.equipment-card h3 { margin-bottom: 8px; font-size: 25px; }
+.equipment-card p:last-child { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
+
 .photo-grid { display: grid; grid-template-columns: repeat(3, 1fr); grid-auto-rows: 260px; gap: 14px; }
 .photo-grid img { height: 100%; }
+.photo-grid figure { position: relative; margin: 0; overflow: hidden; background: var(--forest); }
+.photo-grid figure img { transition: transform .5s ease; }
+.photo-grid figure:hover img { transform: scale(1.035); }
+.photo-grid figcaption { position: absolute; right: 12px; bottom: 12px; left: 12px; padding: 9px 11px; color: white; background: rgba(23,37,30,.84); font-family: var(--serif); font-size: 17px; }
 .photo-grid .wide { grid-column: span 2; }
 .location-grid { display: grid; grid-template-columns: 1fr .8fr; gap: 9%; align-items: center; }
 .location-copy h2 { margin-bottom: 18px; font-size: clamp(38px, 5vw, 58px); line-height: 1.1; }
@@ -122,7 +137,7 @@ footer { padding: 24px 0; color: rgba(255,255,255,.7); background: var(--forest)
   .nav-cta { margin: 12px 0 8px; padding: 11px; text-align: center; }
   .page-hero { min-height: 300px; padding: 54px 0 42px; }
   .section { padding: 58px 0; }
-  .rate-grid, .block-strip, .amenity-grid, .amenity-image-grid, .garden-feature, .parking-feature, .location-grid { grid-template-columns: 1fr; }
+  .rate-grid, .block-strip, .amenity-grid, .amenity-image-grid, .equipment-grid, .garden-feature, .parking-feature, .location-grid { grid-template-columns: 1fr; }
   .rate-card img { height: 220px; }
   .rate-body { min-height: 220px; }
   .block-strip { gap: 13px; margin-top: 34px; }
